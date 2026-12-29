@@ -1,0 +1,19 @@
+{
+  "total_orders": 5200,
+  "total_revenue_inr": 17589591.37,
+  "total_profit_inr": 5890977.31,
+  "profit_margin_pct": 33.5,
+  "avg_order_value_inr": 3382.61,
+  "unique_customers": 1538,
+  "duplicates_removed": 35,
+  "best_month": "October 2025",
+  "best_month_revenue_inr": 2332849.05,
+  "top_category": "Electronics",
+  "top_category_share_pct": 37.0,
+  "top_region": "South",
+  "top_region_share_pct": 31.1,
+  "online_share_pct": 63.0,
+  "top_product": "Smart Watch",
+  "top_product_revenue_inr": 3180845.95,
+  "upi_share_pct": 51.7
+}
